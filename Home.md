@@ -1,6 +1,7 @@
 Welcome to the Snake-CSharp wiki!
 
-**# Road Map**
+
+# **ROAD MAP**
 
 ## In Progress
 * Adding collision checker 
